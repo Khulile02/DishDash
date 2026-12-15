@@ -526,7 +526,7 @@ function VerifyEmailPage() {
             Enter the six-digit verification code sent to your email address.
           </p>
 
-          <h2>CHECK YOUR SPAM IF YOU CAN'T FIND IT !!</h2>
+          <h4>CHECK YOUR SPAM IF YOU CAN'T FIND IT !!</h4>
         </header>
 
         {/* ====================================== */}
